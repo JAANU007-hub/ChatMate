@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Personal data
+chat_history.json
+user_data.json
+settings.json
+data/chat_history.json
